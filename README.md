@@ -1,19 +1,26 @@
 # 🛡️ SOC Analyst Roadmap — Zero to Job Ready
-### By **Ajay Singh** | [Cybersecurity in Hindi](https://youtube.com/@cybersecurityinhindi) 🎥
+### By **Cybersecurity in Hindi** | [YouTube Channel](https://youtube.com/@cybersecurityinhindi) 🎥
 
 > **"Cybersecurity seekho Hindi mein — bilkul free, bilkul sahi"**
 > This roadmap is for students, freshers, and career switchers who want to become a SOC Analyst — explained simply in Hindi.
 
 ---
 
-## 👤 About Me
+## 👤 About This Channel
 
-I am **Ajay Singh**, a Cybersecurity Professional with hands-on experience in SOC and Incident Response.
+**Cybersecurity in Hindi** is India's go-to platform to learn cybersecurity in simple Hindi.
 
-My YouTube channel **Cybersecurity in Hindi** is India's go-to platform to learn cybersecurity in simple Hindi — for students from all backgrounds, including rural and financially limited backgrounds.
+Created by a **Cybersecurity Professional with 4+ years of hands-on experience** in SOC and Incident Response at a top-tier firm.
+
+This channel is for:
+- Students & freshers
+- Career switchers
+- People from rural & financially limited backgrounds
 
 📺 YouTube: [@cybersecurityinhindi](https://youtube.com/@cybersecurityinhindi)
 📸 Instagram: [@cybersecurityinhindi](https://instagram.com/cybersecurityinhindi)
+
+> 📌 No fake promises. Pure learning. Real experience.
 
 ---
 
@@ -44,7 +51,7 @@ My YouTube channel **Cybersecurity in Hindi** is India's go-to platform to learn
 - Firewalls & Routers — basic concept
 
 ### Free Resources:
-- 📺 [My YouTube Playlist — Networking Basics](https://youtube.com/@cybersecurityinhindi)
+- 📺 [YouTube Playlist — Networking Basics](https://youtube.com/@cybersecurityinhindi)
 - 🌐 Professor Messer (Free CompTIA Network+ notes)
 - 📖 TryHackMe — Pre-Security Path (Free)
 
@@ -70,7 +77,7 @@ My YouTube channel **Cybersecurity in Hindi** is India's go-to platform to learn
 - Log files in Linux (`/var/log/syslog`, `/var/log/auth.log`)
 
 ### Free Resources:
-- 📺 [My YouTube — Windows & Linux Videos](https://youtube.com/@cybersecurityinhindi)
+- 📺 [YouTube — Windows & Linux Videos](https://youtube.com/@cybersecurityinhindi)
 - 🌐 OverTheWire: Bandit (Linux practice — free)
 - 🌐 TryHackMe — Linux Fundamentals (Free)
 
@@ -107,7 +114,7 @@ My YouTube channel **Cybersecurity in Hindi** is India's go-to platform to learn
 - Incident Response Lifecycle (NIST Framework)
 
 ### Free Resources:
-- 📺 [My YouTube — Security Fundamentals Series](https://youtube.com/@cybersecurityinhindi)
+- 📺 [YouTube — Security Fundamentals Series](https://youtube.com/@cybersecurityinhindi)
 - 📖 NIST Cybersecurity Framework (free PDF)
 - 🌐 Cybrary — Free SOC Analyst course
 - 🌐 TryHackMe — SOC Level 1 Path
@@ -196,11 +203,11 @@ My YouTube channel **Cybersecurity in Hindi** is India's go-to platform to learn
 ### Certifications to Target (in order):
 | Certificate | Cost | Difficulty |
 |-------------|------|-----------|
-| Google Cybersecurity Certificate | ~$50/month Coursera | ⭐ Beginner |
-| CompTIA Security+ | ~$400 | ⭐⭐ Mid |
-| CompTIA CySA+ | ~$400 | ⭐⭐ Mid |
-| Splunk Core Certified User | Free exam voucher sometimes | ⭐ Beginner |
-| SC-200 (Microsoft Sentinel) | ~$165 | ⭐⭐ Mid |
+| Google Cybersecurity Certificate | ~₹500/month Coursera | ⭐ Beginner |
+| CompTIA Security+ | ~₹33,000 | ⭐⭐ Mid |
+| CompTIA CySA+ | ~₹33,000 | ⭐⭐ Mid |
+| Splunk Core Certified User | Free sometimes | ⭐ Beginner |
+| SC-200 (Microsoft Sentinel) | ~₹13,500 | ⭐⭐ Mid |
 
 ### Interview Questions to Prepare:
 - What is the difference between IDS and IPS?
@@ -227,13 +234,13 @@ My YouTube channel **Cybersecurity in Hindi** is India's go-to platform to learn
 
 ---
 
-## 📺 Follow My YouTube Channel
+## 📺 Follow the Channel
 
-All topics in this roadmap are covered in **Hindi** on my YouTube channel with real examples and tools.
+All topics in this roadmap are covered **in Hindi** on YouTube with real examples and tools.
 
 🔔 **Subscribe:** [Cybersecurity in Hindi](https://youtube.com/@cybersecurityinhindi)
 
-> "Agar aap rural background se ho, financially limited ho — yeh channel aapke liye hai. Free mein seekho, job pao." — Ajay Singh
+> "Agar aap rural background se ho, financially limited ho — yeh channel aapke liye hai. Free mein seekho, job pao." 🙏
 
 ---
 
@@ -242,4 +249,4 @@ If this roadmap helped you, please give it a ⭐ — it helps other students fin
 
 ---
 
-*Made with ❤️ for the Hindi-speaking cybersecurity community of India*
+*Made with ❤️ for the Hindi-speaking cybersecurity community of India 🇮🇳*
